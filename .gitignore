@@ -1,0 +1,5 @@
+# Compiled class files
+*.class
+
+# Folder for compiled files
+bin/
