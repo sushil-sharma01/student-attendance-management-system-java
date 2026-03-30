@@ -54,7 +54,7 @@
 ## 📂 Project Structure
 
 ```
-Capstone/
+ATTENDTRACK/
 ├── MainGUI.java            # Main entry point (GUI Launch)
 ├── bin/                    # Compiled .class files (Build output)
 ├── dao/                    # Database Access Layer (JDBC)
